@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Bestie 🎀</title>
+  <meta name="description" content="A special retro birthday website made with love for my best friend.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=VT323&family=Dancing+Script:wght@600;700&family=Press+Start+2P&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Floating pixel stars background -->
+  <div class="pixel-stars" id="pixel-stars"></div>
+
+  <!-- ===================== INTRO OVERLAY ===================== -->
+  <div id="intro-overlay" class="overlay-container">
+    <div class="checker-bg"></div>
+    <div class="popup-window intro-popup">
+      <div class="popup-header">
+        <div class="header-buttons">
+          <span class="win-btn red"></span>
+          <span class="win-btn yellow"></span>
+          <span class="win-btn green"></span>
+        </div>
+        <span class="popup-title">🎀 ALERT.exe</span>
+      </div>
+      <div class="popup-content">
+        <div class="pixel-hearts-row">
+          <span class="px-heart">♥</span>
+          <span class="px-heart">♥</span>
+          <span class="px-heart">♥</span>
+        </div>
+        <h1 class="intro-title">HAPPY<br>BIRTHDAY<br><span class="title-name">NOOOOORR</span></h1>
+        <div class="intro-msgbox">
+          <p class="vt-text">WARNING: This page contains an EXTREME amount of love. Proceed with caution!</p>
+        </div>
+        <div class="button-group">
+          <button class="pixel-btn cancel-btn" id="cancel-btn">Cancel</button>
+          <button class="pixel-btn start-btn" id="start-btn">Open ♥</button>
+        </div>
+        <div class="loading-bar-wrapper">
+          <div class="loading-label vt-text">Loading love... 100%</div>
+          <div class="loading-bar">
+            <div class="loading-fill"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== MAIN DESKTOP ===================== -->
+  <main id="main-content" class="desktop hidden">
+
+    <!-- Top Marquee -->
+    <div class="marquee-banner">
+      <div class="marquee-inner">
+        ♥ HAPPY BIRTHDAY MY DEAREST &nbsp;&nbsp; ★ YOU ARE THE BESTEST &nbsp;&nbsp; ♥ ILY FOREVER &nbsp;&nbsp; ✿ MY
+        WIFEY &nbsp;&nbsp; ★ TOP 1 ALWAYS &nbsp;&nbsp; ♥ HAPPY BIRTHDAY MY DEAREST &nbsp;&nbsp; ★ YOU ARE THE BESTEST
+        &nbsp;&nbsp; ♥ ILY FOREVER &nbsp;&nbsp; ✿ MY WIFEY &nbsp;&nbsp; ★ TOP 1 ALWAYS &nbsp;&nbsp;
+      </div>
+    </div>
+
+    <!-- Giant Title -->
+    <div class="desktop-title-block">
+      <h1 class="big-cursive">the girl who made everything better</h1>
+      <p class="press-start tiny">— a message for every birthday of yours that i missed —</p>
+    </div>
+
+    <!-- ===== THE 20 SCATTERED MESSAGE WIDGETS ===== -->
+    <div class="desktop-scatter" id="scatter-container">
+
+      <!-- 1: Notepad Window -->
+      <div class="widget notepad-win w1" data-msg="1">
+        <div class="win-header pink-header">
+          <div class="win-btns"><span class="wb red"></span><span class="wb yellow"></span></div>
+          <span class="win-title-txt vt-text">♥ Notepad — message_01.txt</span>
+        </div>
+        <div class="win-body notepad-body">
+          <p class="vt-text notepad-text">i wish we were born together cause we are literally twins. to 1 year old
+            noor-you're the best baby to ever be born.</p>
+        </div>
+      </div>
+
+      <!-- 2: Alert Popup -->
+      <div class="widget alert-win w2" data-msg="2">
+        <div class="win-header blue-header">
+          <div class="win-btns"><span class="wb red"></span></div>
+          <span class="win-title-txt vt-text">❗ Alert!</span>
+        </div>
+        <div class="win-body alert-body">
+          <span class="alert-icon-big">♥</span>
+          <p class="vt-text alert-text">at 2 you wouldn't have even known the magnitude of impact you would have on my
+            life. i wish i were there to see you take your first steps cutie.</p>
+          <button class="pixel-btn ok-btn vt-text">OK ✓</button>
+        </div>
+      </div>
+
+      <!-- 3: Chat Bubble -->
+      <div class="widget chat-bubble w3" data-msg="3">
+        <div class="chat-inner">
+          <p class="vt-text chat-text">If we were in nursery together i would give you all my blocks and clay to play
+            with. you deserve to have all the fun in the world.</p>
+        </div>
+        <div class="chat-tail"></div>
+        <span class="chat-sender vt-text">3 yr old you would be so cute</span>
+      </div>
+
+      <!-- 4: Sticky Note -->
+      <div class="widget sticky-note w4" data-msg="4">
+        <div class="sticky-pin"></div>
+        <p class="dancing-text sticky-text">i think you are the smartest child out there. i know the amount of effort
+          and work you put in everything and i admire you so so much. you inspire me even at 4 yrs old.</p>
+      </div>
+
+      <!-- 5: Music Player -->
+      <div class="widget music-player w5" data-msg="5">
+        <div class="win-header teal-header">
+          <div class="win-btns"><span class="wb red"></span><span class="wb yellow"></span></div>
+          <span class="win-title-txt vt-text">♪ A song that reminds me of you</span>
+        </div>
+        <div class="win-body music-body">
+          <p class="vt-text music-song">♫ Super Trouper-ABBA</p>
+          <div class="music-controls">
+            <span class="music-btn">|◄</span>
+            <span class="music-btn play-btn">▶</span>
+            <span class="music-btn">►|</span>
+          </div>
+          <div class="music-bar">
+            <div class="music-progress"></div>
+          </div>
+          <p class="vt-text music-msg" style="font-size:1.2rem;">TONIGHT THE SUPER TROUPER BEAMS ARE GONNA BLIND ME BUT
+            I WON'T FEEL BLUE LIKE I ALWAYS DO CAUSE SOMEWHERE IN THE CROWD IS YOUUUUU ♫</p>
+        </div>
+      </div>
+
+      <!-- 6: Pixel Art Bestie Frame -->
+      <div class="widget photo-win w6" data-msg="6">
+        <div class="win-header pink-header">
+          <div class="win-btns"><span class="wb red"></span><span class="wb yellow"></span></div>
+          <span class="win-title-txt vt-text">i wish i actually had a pic with you at 6</span>
+        </div>
+        <div class="win-body photo-body">
+          <img src="assets/bestie_pixel_art.png" alt="Cute pixel art of two best friends" class="pixel-art-img">
+          <p class="vt-text photo-caption">i wish i could just hug the fuck out of you cause you're so adorable right
+            now, i can't imagine how adorable you'd be at 6</p>
+        </div>
+      </div>
+
+      <!-- 7: Error Dialog -->
+      <div class="widget error-win w7" data-msg="7">
+        <div class="win-header red-header">
+          <div class="win-btns"><span class="wb close-x">✕</span></div>
+          <span class="win-title-txt vt-text">ERROR: too amazing</span>
+        </div>
+        <div class="win-body error-body">
+          <p class="vt-text error-text">I don't even know how a person like you exists. I cannot articulate the scale of
+            your amazingness like i think the scale would be broken.</p>
+          <div class="error-btns">
+            <button class="pixel-btn err-ok vt-text">Retry</button>
+            <button class="pixel-btn err-cancel vt-text">Ignore</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8: Speech Bubble -->
+      <div class="widget speech-bubble w8" data-msg="8">
+        <p class="vt-text speech-text">At 8 i was lowkey fried idk but if i were to meet you then i think you would've
+          changed the trajectory of my life like you have done even now.</p>
+        <div class="speech-tail-bottom"></div>
+      </div>
+
+      <!-- 9: Notepad 2 -->
+      <div class="widget notepad-win w9" data-msg="9">
+        <div class="win-header yellow-header">
+          <div class="win-btns"><span class="wb red"></span><span class="wb yellow"></span></div>
+          <span class="win-title-txt vt-text">♡ notes — love yourself</span>
+        </div>
+        <div class="win-body notepad-body">
+          <p class="vt-text notepad-text">What is there to not love about you? That list would not exist. The way your
+            voice gets so squeaky when you are excited, the way you give the best hugs ever, the way i can talk to you
+            about anything, the list of "I LOVE YOU FOR" is endless. i hope you love yourself the way i love you.</p>
+        </div>
+      </div>
+
+      <!-- 10: Loading / Download -->
+      <div class="widget loading-win w10" data-msg="10">
+        <div class="win-header orange-header">
+          <div class="win-btns"><span class="wb red"></span></div>
+          <span class="win-title-txt vt-text">⬇ Downloading: my feelings for you</span>
+        </div>
+        <div class="win-body loading-body">
+          <p class="vt-text">Sending all my love...</p>
+          <div class="dl-bar">
+            <div class="dl-fill"></div>
+          </div>
+          <p class="vt-text dl-msg">I feel that you deserve everything good in this entire universe. All the good you
+            have put out into this world, you deserve it all back and way way more. I miss the feeling of holding you in
+            my arms and just being there with you. It is so easy to just be with you. You bring such warmth and love you
+            dont know.</p>
+          <button class="pixel-btn cancel-btn-sm vt-text">Cancel</button>
+        </div>
+      </div>
+
+      <!-- 11: Sticky Note 2 -->
+      <div class="widget sticky-note sticky-yellow w11" data-msg="11">
+        <div class="sticky-pin"></div>
+        <p class="dancing-text sticky-text">I can't wait to see you soon. My eyes genuinely miss the sight of your
+          beautiful face. I want to be with you again and just have fun.</p>
+      </div>
+
+      <!-- 12: Chat Bubble 2 -->
+      <div class="widget chat-bubble chat-bubble-right w12" data-msg="12">
+        <div class="chat-inner chat-inner-purple">
+          <p class="vt-text chat-text">I think if i were born in another universe i would still want to come find you.
+            You are one of the greatest treasures of my life.</p>
+        </div>
+        <div class="chat-tail chat-right-tail"></div>
+        <span class="chat-sender vt-text chat-right-sender">~ your person ♥</span>
+      </div>
+
+      <!-- 13: Browser Window -->
+      <div class="widget browser-win w13" data-msg="13">
+        <div class="win-header grey-header">
+          <div class="win-btns"><span class="wb red"></span><span class="wb yellow"></span><span
+              class="wb green"></span></div>
+          <span class="win-title-txt vt-text">🌐 the right person </span>
+        </div>
+        <div class="win-body browser-body">
+          <div class="url-bar vt-text">https://youareincredible.com/message-13</div>
+          <p class="vt-text browser-text">You are the right person. For everything. You are genuinely the entire
+            package. There has never been a person who has been more right. </p>
+        </div>
+      </div>
+
+      <!-- 14: Hearts & Stars Sticker -->
+      <div class="widget sticker-card w14" data-msg="14">
+        <div class="sticker-hearts">♥ ★ ♥ ★ ♥</div>
+        <p class="dancing-text sticker-text">I can't define or express how i feel about you cause the feeling of just
+          knowing you is so overwhelming.</p>
+        <div class="sticker-hearts">♥ ★ ♥ ★ ♥</div>
+      </div>
+
+      <!-- 15: Notepad 3 -->
+      <div class="widget notepad-win w15" data-msg="15">
+        <div class="win-header pink-header">
+          <div class="win-btns"><span class="wb red"></span><span class="wb yellow"></span></div>
+          <span class="win-title-txt vt-text">✏ diary(15) </span>
+        </div>
+        <div class="win-body notepad-body">
+          <p class="vt-text notepad-text">Dear Diary, in about a year i will meet a girl who will change my life. I'm
+            super excited about it. I can't wait to experience the sheer joy of being around her.</p>
+        </div>
+      </div>
+
+      <!-- 16: Alert Popup 2 -->
+      <div class="widget alert-win alert-win-pink w16" data-msg="16">
+        <div class="win-header pink-header">
+          <div class="win-btns"><span class="wb red"></span></div>
+          <span class="win-title-txt vt-text">🎀 New Notification!</span>
+        </div>
+        <div class="win-body alert-body">
+          <span class="alert-icon-big">🎂</span>
+          <p class="vt-text alert-text">I WISH I WERE THERE TO CELEBRATE EVERY BIRTHDAY YOU'VE EVER HAD! HAPPYBDAY!!</p>
+          <button class="pixel-btn ok-btn vt-text">Yay! ♥</button>
+        </div>
+      </div>
+
+      <!-- 17: Speech Bubble 2 -->
+      <div class="widget speech-bubble speech-bubble-pink w17" data-msg="17">
+        <p class="vt-text speech-text">This was the first birthday of yours that we celebrated together. I can still
+          remember looking for different sticky notes for you and being so excited to get you flowers.</p>
+        <div class="speech-tail-bottom speech-tail-pink"></div>
+      </div>
+
+      <!-- 18: Music Player 2 -->
+      <div class="widget music-player w18" data-msg="18">
+        <div class="win-header purple-header">
+          <div class="win-btns"><span class="wb red"></span><span class="wb yellow"></span></div>
+          <span class="win-title-txt vt-text">♪ Yellow.mp3</span>
+        </div>
+        <div class="win-body music-body">
+          <p class="vt-text music-song">♫ Another song that reminds me of you.</p>
+          <div class="music-controls">
+            <span class="music-btn">|◄</span>
+            <span class="music-btn play-btn">▶</span>
+            <span class="music-btn">►|</span>
+          </div>
+          <div class="music-bar">
+            <div class="music-progress long-progress"></div>
+          </div>
+          <p class="vt-text music-msg">All the stars they shine for you but you shine brighter than the brightest star
+            in the universe</p>
+        </div>
+      </div>
+
+      <!-- 19: Pixel Art Birthday Scene -->
+      <div class="widget photo-win w19" data-msg="19">
+        <div class="win-header yellow-header">
+          <div class="win-btns"><span class="wb red"></span><span class="wb yellow"></span></div>
+          <span class="win-title-txt vt-text">🎂 Happy birthday cutie</span>
+        </div>
+        <div class="win-body photo-body">
+          <img src="assets/birthday_pixel_scene.png" alt="Cute pixel art birthday scene with cake and hearts"
+            class="pixel-art-img">
+          <p class="vt-text photo-caption">I would've celebrated your 19th birthday even harder if i knew that i
+            wouldn't get to be with you for your 20th birthday. I would've tried to give you all the love in the world.
+          </p>
+        </div>
+      </div>
+
+      <!-- 20: Final Full-Width Message -->
+      <div class="widget finale-card w20" data-msg="20">
+        <div class="finale-stars">★ ★ ★ ★ ★</div>
+        <h2 class="finale-title dancing-text">Happt birthday Niharika, i love you</h2>
+        <p class="vt-text finale-text">
+          I wanted to write letters for you but unfortunately meri exams aagayi. I wanted to do something grand to
+          celebrate your grandoise. But this website is all i could do in the time i had. I am so sorry cutie. Just know
+          that this is not even like 1% of how i feel about you or want to tell you. When i see you i am going to make
+          you feel like you are worth more than a trillion dollars. I want to always see you happy. And if you ever feel
+          down just know that i will always love you. No matter the time, distance, or circumstances, i will always
+          always love you from the depths of my heart. I will alwyas look out for you and make sure you never ever feel
+          alone. Happy birthday Noor, I love you.
+        </p>
+        <div class="finale-hearts">♥ ♥ ♥</div>
+      </div>
+
+    </div><!-- /scatter-container -->
+
+    <!-- Footer -->
+    <footer class="desktop-footer">
+      <p class="press-start tiny footer-txt">made with ♥ just for you</p>
+      <p class="vt-text footer-sub">HAPPY BIRTHDAY — FOREVER MY FAVOURITE</p>
+    </footer>
+
+  </main><!-- /main-content -->
+
+  <script src="script.js"></script>
+</body>
+
+</html>
